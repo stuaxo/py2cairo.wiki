@@ -1,7 +1,7 @@
 Welcome to the py2cairo wiki!
 
 
-Interesting repos
+Repos with patches
 
 hydrargyrum - mesh gradient, script surface + possibly more
 https://github.com/hydrargyrum/py2cairo
@@ -9,8 +9,6 @@ https://github.com/hydrargyrum/py2cairo
 dieterv - windows support
 
 https://github.com/dieterv/py2cairo
-
-Unknown
 
 Olymk2
 Updates configure.ac
