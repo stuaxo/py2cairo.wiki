@@ -3,9 +3,6 @@ Welcome to the py2cairo wiki!
 
 # Repos with patches
 
-hydrargyrum - mesh gradient, script surface + possibly more
-https://github.com/hydrargyrum/py2cairo
-
 ## dieterv [windows]
 
 https://github.com/dieterv/py2cairo
@@ -13,6 +10,13 @@ https://github.com/dieterv/py2cairo
 ### windows branch
 
 * [ ] Test, mergability
+
+## hydrargyrum - mesh gradient, script surface + possibly more
+https://github.com/hydrargyrum/py2cairo
+
+### gh-pages branch
+Github pages about mesh gradients.
+* [ ] See what is here..
 
 ## Olymk2 - update configure.ac
 
